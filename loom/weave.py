@@ -112,7 +112,7 @@ def layers(art, size, phases, prefix="p"):
 W, H, S = 80, 50, 10
 
 
-def patch(name, title, line, ground, ink, border, art, phases, seconds, low=.28, label=None):
+def patch(name, title, line, ground, ink, border, art, phases, seconds, low=.28, label=None, unofficial=False):
     art = dict(art)
     cells, width = word(label or title.upper())
     for x, y in cells:
@@ -122,6 +122,8 @@ def patch(name, title, line, ground, ink, border, art, phases, seconds, low=.28,
             c = tibeb(x + 4, y, 5, border)
             if c:
                 art[(x, y)] = (c, None)
+    font = "font-family=\"-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif\""
+    badge = f'<rect x="590" y="322" width="160" height="42" rx="21" fill="none" stroke="{ink}" stroke-width="2.5"/><text x="670" y="351" text-anchor="middle" fill="{ink}" {font} font-size="25" font-weight="600">Unofficial</text>' if unofficial else ""
     delays = "".join(f".p{i}{{animation-delay:{(i / phases - 1) * seconds:.2f}s}}" for i in range(phases))
     svg = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="{title}: {line}">
 <style>
@@ -133,7 +135,7 @@ def patch(name, title, line, ground, ink, border, art, phases, seconds, low=.28,
 <pattern id="t" width="10" height="10" patternUnits="userSpaceOnUse"><path d="M0 0h10M0 5h10" stroke="#000" stroke-opacity=".09"/><path d="M0 0v10" stroke="#fff" stroke-opacity=".05"/></pattern></defs>
 <g clip-path="url(#c)"><rect width="800" height="500" fill="{ground}"/><rect width="800" height="500" fill="url(#t)"/>
 {layers(art, S, phases)}
-<text x="50" y="442" fill="{ink}" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="31" font-weight="500">{line}</text></g>
+<text x="50" y="442" fill="{ink}" {font} font-size="31" font-weight="500">{line}</text>{badge}</g>
 </svg>
 """
     (OUT / f"{name}.svg").write_text(svg, encoding="utf-8")
@@ -284,10 +286,10 @@ def header(theme, ground, ink, thread, colours, fringe):
     art = {}
     for x in range(w):
         for y in range(9):
-            c = tibeb(x + 3, y, 9, colours)
+            c = tibeb(x + 13, y, 9, colours)
             if c:
                 art[(x, y)] = art[(x, h - 1 - y)] = (c, None)
-    x0 = 11
+    x0 = 10
     for i, ch in enumerate("ABENEZER"):
         for x, y in poly(BIG[ch], 14, 17):
             if any(ax <= x < bx and ay <= y < by for ax, ay, bx, by in HOLES.get(ch, [])):
@@ -332,10 +334,10 @@ def main():
     patch("lemad", "Lemad", "Your bank's messages, as one clear picture", GREEN, COTTON, [COTTON, GOLD, RED], lemad(), 12, 2.4, .5)
     patch("dimts", "Dimts", "Amharic and English speech to text, offline", RED, COTTON, [COTTON, GOLD, INK], dimts(), 9, 1.8, .3)
     patch("hop", "Hop", "Send anything between your devices", GOLD, INK, [INK, RED, GREEN], hop(), 9, 2.2, .12)
-    patch("hoshi", "Hoshi", "An AniList client that plays and reads", INDIGO, COTTON, [COTTON, GOLD, ORANGE], hoshi(), 12, 3.6, .35)
+    patch("hoshi", "Hoshi", "Anime and manga, with AniList and MAL", INDIGO, COTTON, [COTTON, GOLD, ORANGE], hoshi(), 12, 3.6, .35, unofficial=True)
     patch("lumen", "Lumen", "A video player to use, or to build in", INK, COTTON, [COTTON, GOLD, RED], lumen(), 12, 2.4, .25)
     patch("tessera", "Tessera", "Gives your old cards a new job", TEAL, COTTON, [COTTON, GOLD, ORANGE], tessera(), 12, 2.6, .15)
-    patch("apex", "Apex", "Your Vercel deployments, on your phone", COTTON, INK, [INK, RED, GREEN], apex(), 23, 4, .82)
+    patch("apex", "Apex", "Your Vercel deployments, on your phone", COTTON, INK, [INK, RED, GREEN], apex(), 23, 4, .82, unofficial=True)
     patch("selam", "Selam", "It means hello. Say it back on LinkedIn", PLUM, COTTON, [COTTON, GOLD, RED], selam(), 9, 3, .45, label="SAY HI")
 
 

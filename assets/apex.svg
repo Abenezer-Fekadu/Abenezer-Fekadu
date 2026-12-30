@@ -53,5 +53,5 @@
 <path class="p p17" fill="#c8202f" d="M370.7 120.7h8.6v8.6h-8.6zM430.7 120.7h8.6v8.6h-8.6z"/>
 <path class="p p18" fill="#c8202f" d="M360.7 110.7h8.6v8.6h-8.6zM440.7 110.7h8.6v8.6h-8.6z"/>
 <path class="p p22" fill="#c8202f" d="M400.7 70.7h8.6v8.6h-8.6z"/>
-<text x="50" y="442" fill="#15161d" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="31" font-weight="500">Your Vercel deployments, on your phone</text></g>
+<text x="50" y="442" fill="#15161d" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="31" font-weight="500">Your Vercel deployments, on your phone</text><rect x="590" y="322" width="160" height="42" rx="21" fill="none" stroke="#15161d" stroke-width="2.5"/><text x="670" y="351" text-anchor="middle" fill="#15161d" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="25" font-weight="600">Unofficial</text></g>
 </svg>

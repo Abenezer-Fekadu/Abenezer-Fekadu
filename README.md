@@ -1,21 +1,48 @@
-### Hi there 👋
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/cloth-dark.svg">
+    <img src="assets/cloth-light.svg" width="100%" alt="Abenezer, woven into cloth with a tibeb border">
+  </picture>
+</p>
 
-<!--
-**Abenezer-Fekadu/Abenezer-Fekadu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
--->
-<!-- ## 🌐 Socials: -->
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/abenezer-fekadu-096027208/) 
+### ሰላም, I'm Abenezer 👋
 
-# 💻 Tech Stack:
-![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=c-sharp&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white) ![GraphQL](https://img.shields.io/badge/-GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white) ![Kotlin](https://img.shields.io/badge/kotlin-%230095D5.svg?style=for-the-badge&logo=kotlin&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=java&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Heroku](https://img.shields.io/badge/heroku-%23430098.svg?style=for-the-badge&logo=heroku&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white) ![Apollo-GraphQL](https://img.shields.io/badge/-ApolloGraphQL-311C87?style=for-the-badge&logo=apollo-graphql) ![Chakra](https://img.shields.io/badge/chakra-%234ED1C5.svg?style=for-the-badge&logo=chakraui&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%23563D7C.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![DjangoREST](https://img.shields.io/badge/DJANGO-REST-ff1709?style=for-the-badge&logo=django&logoColor=white&color=ff1709&labelColor=gray) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![jQuery](https://img.shields.io/badge/jquery-%230769AD.svg?style=for-the-badge&logo=jquery&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![NuxtJS](https://img.shields.io/badge/Nuxt-black?style=for-the-badge&logo=nuxt.js&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23000000.svg?style=for-the-badge&logo=npm&logoColor=white) ![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![ANDROID](https://img.shields.io/badge/android-%2320232a.svg?style=for-the-badge&logo=android&logoColor=%a4c639) ![Socket.io](https://img.shields.io/badge/Socket.io-black?style=for-the-badge&logo=socket.io&badgeColor=010101) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Vue.js](https://img.shields.io/badge/vuejs-%2335495e.svg?style=for-the-badge&logo=vuedotjs&logoColor=%234FC08D) ![Vuetify](https://img.shields.io/badge/Vuetify-1867C0?style=for-the-badge&logo=vuetify&logoColor=AEDDFF) ![Yarn](https://img.shields.io/badge/yarn-%232C8EBB.svg?style=for-the-badge&logo=yarn&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) 	![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Adobe XD](https://img.shields.io/badge/Adobe%20XD-470137?style=for-the-badge&logo=Adobe%20XD&logoColor=#FF61F6) ![Trello](https://img.shields.io/badge/Trello-%23026AA7.svg?style=for-the-badge&logo=Trello&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white) ![LINUX](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-# 📊 GitHub Stats:
-![](https://github-readme-streak-stats.herokuapp.com/?user=Abenezer-Fekadu&theme=dark&hide_border=true)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Abenezer-Fekadu&theme=dark&hide_border=true&include_all_commits=false&count_private=true&layout=compact)
+I'm a software engineer in Ethiopia. Lately I make apps that do their work on your own device, with no account and no server in the middle wherever I can avoid one. Each patch below opens one of them, and the last one says hello to me.
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Abenezer-Fekadu&theme=radical&no-frame=true&no-bg=false&margin-w=4)
+<p align="center">
+  <a href="https://github.com/Abenezer-Fekadu/lemad"><img src="assets/lemad.svg" width="400" alt="Lemad: your bank's messages, as one clear picture"></a>
+  <a href="https://github.com/Abenezer-Fekadu/dimts"><img src="assets/dimts.svg" width="400" alt="Dimts: Amharic and English speech to text, offline"></a>
+  <a href="https://github.com/Abenezer-Fekadu/hop"><img src="assets/hop.svg" width="400" alt="Hop: send anything between your devices"></a>
+  <a href="https://github.com/Abenezer-Fekadu/Hoshi"><img src="assets/hoshi.svg" width="400" alt="Hoshi: an AniList client that plays and reads"></a>
+  <a href="https://github.com/Abenezer-Fekadu/lumen-player"><img src="assets/lumen.svg" width="400" alt="Lumen: a video player to use, or to build in"></a>
+  <a href="https://github.com/Abenezer-Fekadu/tessera"><img src="assets/tessera.svg" width="400" alt="Tessera: gives your old cards a new job"></a>
+  <a href="https://github.com/Abenezer-Fekadu/apex"><img src="assets/apex.svg" width="400" alt="Apex: your Vercel deployments, on your phone"></a>
+  <a href="https://www.linkedin.com/in/abenezer-fekadu-096027208/"><img src="assets/selam.svg" width="400" alt="Say hi to me on LinkedIn"></a>
+</p>
 
----
-[![](https://visitcount.itsvg.in/api?id=Abenezer-Fekadu&icon=6&color=0)](https://visitcount.itsvg.in)
+### The threads
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+| Project | Woven from | Try it |
+| :-- | :-- | :-- |
+| **Lemad** knows 33 Ethiopian banks and wallets | Flutter, Kotlin | [Website](https://lemad.vercel.app) |
+| **Dimts** has a voice keyboard for every other app | TypeScript, Preact, Rust, Kotlin | [Download](https://github.com/Abenezer-Fekadu/dimts/releases) |
+| **Hop** runs on Windows, Linux, Android and Android TV | Rust, Tauri, TypeScript | [Download](https://github.com/Abenezer-Fekadu/hop/releases/latest) |
+| **Hoshi** keeps your AniList and MyAnimeList up to date | Flutter, JavaScript | [Website](https://lumen-hoshi-web.vercel.app/hoshi/) |
+| **Lumen** fits into web, React Native and Flutter apps | TypeScript, Kotlin, Flutter | [Website](https://lumen-hoshi-web.vercel.app/lumen/) |
+| **Tessera** has 21 steps a card can set off | Flutter, Kotlin | [Download](https://github.com/Abenezer-Fekadu/tessera/releases) |
+| **Apex** tells you when a deployment is done | Flutter | [Download](https://github.com/Abenezer-Fekadu/apex/releases) |
+
+<details>
+<summary><b>Everything else in the basket</b></summary>
+<br>
+
+**Languages:** Python, Java, C#, JavaScript, HTML, CSS<br>
+**Web:** React, Vue, Nuxt, Vuetify, Tailwind CSS, Chakra UI, Bootstrap, jQuery<br>
+**Servers:** Node.js, Express, Django, Django REST, Flask, Laravel, GraphQL, Apollo, Socket.io, JWT, Nginx<br>
+**Data:** PostgreSQL, MySQL, SQLite, MongoDB, Firebase<br>
+**Hosting:** Vercel, Netlify, Heroku<br>
+**Tools:** Linux, Anaconda, npm, Yarn, Figma, Adobe XD, Jira, Trello, Notion
+
+</details>
+
+<sub>The cloth is modelled on tibeb, the woven border of Ethiopian cotton. No image editor was used: <a href="loom/weave.py">a small Python loom</a> places every stitch.</sub>
